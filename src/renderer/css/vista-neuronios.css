@@ -1,0 +1,13 @@
+/* Vista "neuronios". Prefixo das classes: vt-neuronios. Cores e letras vêm de tema.css. */
+.vt-neuronios { position: absolute; inset: 0; overflow: hidden; background: var(--bg); --e: var(--etiquetas, 1); }
+.vt-neuronios canvas { position: absolute; inset: 0; display: block; touch-action: none; cursor: grab; } .vt-neuronios canvas.aponta { cursor: pointer; } .vt-neuronios canvas.pegando { cursor: grabbing; }
+.vt-neuronios > svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; fill: none; stroke: var(--line-strong); stroke-width: 1; }
+.vt-neuronios-nomes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; } .vt-neuronios-nomes > * { position: absolute; left: 0; top: 0; width: max-content; }
+.vt-neuronios-nome { display: flex; flex-wrap: wrap; align-items: center; gap: 1px 8px; max-width: calc(300px * var(--e)); padding: 4px 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-raised); color: var(--text); font-size: calc(15px * var(--e)); line-height: 1.3; }
+.vt-neuronios-nome b { font-weight: 700; } .vt-neuronios-nome span { color: var(--text-dim); overflow-wrap: anywhere; } .vt-neuronios-nome.fala span { color: var(--text); }
+.vt-neuronios-nome.escolhido { border-color: var(--acao); box-shadow: 0 0 0 1px var(--acao); }
+.vt-neuronios-nome.precisa { background: var(--chama); border-color: var(--chama); } .vt-neuronios-nome.precisa, .vt-neuronios-nome.precisa span { color: var(--chama-tinta); }
+.vt-neuronios-nome.precisa.escolhido { border-color: var(--acao); }
+.vt-neuronios-nome img, .vt-neuronios-projeto img { width: calc(26px * var(--e)); height: calc(26px * var(--e)); border-radius: 3px; object-fit: cover; } .vt-neuronios-nome.so-imagem { padding: 2px; }
+.vt-neuronios-projeto { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: calc(15px * var(--e)); font-weight: 600; line-height: 1.3; } .vt-neuronios-projeto i { width: 11px; height: 11px; border-radius: 2px; flex: none; }
+.vt-neuronios-aviso { margin: 40px; color: var(--text); }

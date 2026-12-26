@@ -1,0 +1,98 @@
+{
+  "name": "yggdrasil",
+  "productName": "Yggdrasil",
+  "version": "1.0.0",
+  "description": "Yggdrasil: um mundo 3D nórdico e uma oficina de terminais para agentes de IA que trabalham juntos.",
+  "author": "imperiumprimusdev-dev",
+  "license": "MIT",
+  "private": true,
+  "main": "out/main/index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && electron .",
+    "dev": "node scripts/build.mjs && electron . --dev",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dist": "node scripts/build.mjs && electron-builder --win nsis",
+    "demo": "node scripts/build.mjs && node scripts/demo.cjs"
+  },
+  "dependencies": {
+    "@xterm/headless": "6.0.0",
+    "node-pty": "1.1.0",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/ws": "8.5.13",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.1",
+    "esbuild": "0.28.2",
+    "three": "0.169.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "build": {
+    "appId": "io.github.imperiumprimusdev-dev.yggdrasil",
+    "productName": "Yggdrasil",
+    "directories": {
+      "output": "release"
+    },
+    "npmRebuild": false,
+    "icon": "resources/icons/yggdrasil.ico",
+    "files": [
+      "out/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "src/renderer",
+        "to": "renderer"
+      },
+      {
+        "from": "resources/cli",
+        "to": "cli"
+      },
+      {
+        "from": "resources/icons",
+        "to": "icons"
+      },
+      {
+        "from": "resources/voz",
+        "to": "voz"
+      }
+    ],
+    "extraFiles": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "asarUnpack": [
+      "node_modules/node-pty/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "resources/icons/yggdrasil.ico"
+    },
+    "nsis": {
+      "guid": "2a11b68e-779c-5a11-a81a-8f6f3e9efdea",
+      "oneClick": true,
+      "perMachine": false,
+      "allowElevation": false,
+      "shortcutName": "Yggdrasil",
+      "uninstallDisplayName": "Yggdrasil"
+    }
+  },
+  "homepage": "https://github.com/imperiumprimusdev-dev/Yggdrasil",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imperiumprimusdev-dev/Yggdrasil.git"
+  },
+  "bugs": "https://github.com/imperiumprimusdev-dev/Yggdrasil/issues",
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "terminal",
+    "electron",
+    "threejs",
+    "multi-agent"
+  ]
+}

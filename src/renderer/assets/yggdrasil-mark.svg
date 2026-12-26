@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yggdrasil">
+  <rect width="64" height="64" rx="9" fill="#1F4E79"/>
+  <g fill="none" stroke="#F0F2EE" stroke-width="5" stroke-linejoin="miter">
+    <path d="M32 9v46"/><path d="M14 13v7l18 14 18-14v-7"/><path d="M14 51v-3l18-14 18 14v3"/>
+  </g>
+  <path d="M32 27.5l6.5 6.5-6.5 6.5-6.5-6.5z" fill="#D9A32B"/>
+</svg>

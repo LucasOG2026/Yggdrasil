@@ -1,0 +1,40 @@
+/* Vista "linhas". Prefixo das classes: vt-linhas. Cores e letras vêm de tema.css. */
+.vt-linhas { position: absolute; inset: 0; overflow: hidden; background: var(--bg); user-select: none; }
+.vt-linhas-mapa { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; font-family: var(--font-body); }
+.vt-linhas.sobre .vt-linhas-mapa, .vt-linhas-inicio { cursor: pointer; } .vt-linhas.arrastando .vt-linhas-mapa { cursor: grabbing; }
+.vt-linhas-mapa :is(path, circle) { fill: none; stroke-linecap: round; stroke-linejoin: round; } .vt-linhas-mapa text { fill: var(--text); }
+.vt-linhas-mapa .vt-linhas-trama path { fill: inherit; }
+.vt-linhas-mapa .vt-linhas-alvo { fill: transparent; }
+
+.vt-linhas-linha { stroke-width: 8; }
+.vt-linhas-selo { fill: none; stroke-width: 3; }
+.vt-linhas-projeto { font-size: calc(18px * var(--etiquetas)); font-weight: 700; }
+.vt-linhas-mapa .vt-linhas-resumo { font-size: calc(13px * var(--etiquetas)); fill: var(--text-dim); }
+.vt-linhas-central { fill: var(--bg-raised); stroke: var(--text); stroke-width: 4; }
+.vt-linhas-central-nome { font-size: calc(20px * var(--etiquetas)); font-weight: 700; text-anchor: middle; }
+.vt-linhas-mapa .vt-linhas-central-conta { font-size: calc(13px * var(--etiquetas)); text-anchor: middle; fill: var(--text-dim); }
+
+/* estações */
+.vt-linhas-mapa .vt-linhas-vao { fill: var(--bg); }
+.vt-linhas-mapa .vt-linhas-ponto { fill: var(--bg-raised); stroke: var(--cor); stroke-width: 4; }
+.vt-linhas-nome { font-size: calc(16px * var(--etiquetas)); font-weight: 600; } .vt-linhas-mapa .vt-linhas-texto { font-size: calc(13px * var(--etiquetas)); fill: var(--text-dim); }
+.vt-linhas-mapa .trabalhando .vt-linhas-ponto { fill: var(--cor); }
+.vt-linhas-mapa .vt-linhas-miolo { fill: var(--text); } .vt-linhas-mapa .reuniao .vt-linhas-ponto { stroke: var(--text); }
+.vt-linhas-certo { stroke: var(--cor); stroke-width: 2.6; }
+.vt-linhas-mapa .dormindo .vt-linhas-ponto { fill: var(--bg); stroke: var(--line-strong); stroke-width: 2; } .vt-linhas-mapa .dormindo .vt-linhas-nome { fill: var(--text-dim); font-weight: 400; } .vt-linhas-mapa .dormindo image { opacity: .45; }
+.vt-linhas-mapa .imagem .vt-linhas-ponto { fill: none; stroke-width: 2.5; } .vt-linhas-mapa .imagem.trabalhando .vt-linhas-ponto { stroke-width: 6; }
+.vt-linhas-placa { fill: var(--acao-veu); stroke: var(--acao); stroke-width: 2; }
+.vt-linhas-mapa .precisa .vt-linhas-placa { fill: var(--chama); stroke: var(--chama-tinta); stroke-width: 1.5; } .vt-linhas-mapa .precisa text { fill: var(--chama-tinta); } .vt-linhas-mapa .precisa .vt-linhas-texto { font-weight: 600; }
+.vt-linhas-mapa .precisa .vt-linhas-ponto { fill: var(--chama); stroke: var(--chama-tinta); stroke-width: 2.5; } .vt-linhas-mapa .precisa.imagem .vt-linhas-ponto { fill: none; stroke: var(--chama); stroke-width: 6; } .vt-linhas-sinal { stroke: var(--chama-tinta); stroke-width: 3; }
+.vt-linhas-mapa .precisa.marcada .vt-linhas-placa { stroke: var(--acao); stroke-width: 4; }
+
+/* ramais e trens */
+.vt-linhas-reuniao { stroke: var(--text); stroke-width: 3.5; }
+.vt-linhas-ramal { stroke: var(--text-dim); stroke-width: 3; stroke-dasharray: 9 7; stroke-linecap: butt; } .vt-linhas-via { stroke: none; }
+.vt-linhas-trem rect { fill: var(--text); stroke: var(--bg); stroke-width: 2.5; } .vt-linhas-trem path { stroke: var(--bg); stroke-width: 2.6; }
+.vt-linhas-festa { stroke-width: 4; }
+
+/* o que flutua */
+.vt-linhas-falas { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.vt-linhas-fala, .vt-linhas-dica { position: absolute; left: 0; top: 0; display: grid; gap: 1px; width: max-content; max-width: calc(280px * var(--letra)); padding: 7px 12px; border: 1px solid var(--line-strong); border-radius: var(--r-g); background: var(--bg-raised); box-shadow: var(--sombra); overflow-wrap: anywhere; pointer-events: none; font-size: calc(13px * var(--letra)); line-height: 1.35; }
+.vt-linhas-dica span { color: var(--text-dim); }

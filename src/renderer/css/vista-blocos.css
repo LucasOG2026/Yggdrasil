@@ -1,0 +1,11 @@
+/* Vista "blocos". Prefixo das classes: vt-blocos. Cores e letras vêm de tema.css. */
+.vt-blocos { position: absolute; inset: 0; overflow: hidden; }
+.vt-blocos > canvas { display: block; touch-action: none; }
+.vt-blocos-nomes { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.vt-blocos-nome, .vt-blocos-projeto { position: absolute; left: 0; top: 0; width: max-content; border-radius: var(--r); background: var(--bg-raised); color: var(--text); line-height: 1.25; }
+.vt-blocos-nome { max-width: calc(240px * var(--etiquetas)); padding: 2px 7px; font-size: calc(13px * var(--etiquetas)); }
+.vt-blocos-nome b { font-weight: 600; } .vt-blocos-nome span { display: block; font-size: calc(12.5px * var(--etiquetas)); overflow-wrap: anywhere; }
+.vt-blocos-nome.fala { padding: 5px 10px; border: 1px solid var(--line-strong); }
+.vt-blocos-nome.precisa { background: var(--chama); color: var(--chama-tinta); }
+.vt-blocos-projeto { display: flex; align-items: center; gap: 7px; padding: 3px 9px 3px 4px; font-size: calc(14px * var(--etiquetas)); font-weight: 700; }
+.vt-blocos-projeto .trama, .vt-blocos-foto { width: calc(20px * var(--etiquetas)); height: calc(20px * var(--etiquetas)); border-radius: 3px; object-fit: cover; flex: none; }

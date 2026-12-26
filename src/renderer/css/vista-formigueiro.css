@@ -1,0 +1,12 @@
+/* Vista "formigueiro". Prefixo das classes: vt-formigueiro. Cores e letras vêm de tema.css. */
+.vt-formigueiro { overflow: hidden; }
+.vt-formigueiro > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.vt-formigueiro > canvas.toca { cursor: pointer; } .vt-formigueiro > canvas.arrasta { cursor: grabbing; }
+.vt-formigueiro-avisos { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-size: calc(13px * var(--etiquetas)); line-height: 1.35; }
+.vt-formigueiro-avisos > * { position: absolute; left: 0; top: 0; width: max-content; }
+.vt-formigueiro-ficha { display: flex; align-items: center; gap: 10px; max-width: calc(300px * var(--etiquetas)); padding: 7px 12px; border: 1px solid var(--line-strong); border-radius: var(--r); background: var(--bg-raised); color: var(--text); box-shadow: var(--sombra); z-index: 2; }
+.vt-formigueiro-ficha > div { display: grid; min-width: 0; } .vt-formigueiro-ficha b { font-size: calc(14px * var(--etiquetas)); } .vt-formigueiro-ficha span { color: var(--text-dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vt-formigueiro-ficha img { width: calc(46px * var(--etiquetas)); height: calc(46px * var(--etiquetas)); border-radius: 3px; object-fit: cover; flex: none; }
+.vt-formigueiro-ficha.escolhido { border: 2px solid var(--acao); }
+.vt-formigueiro-ficha.precisa { background: var(--chama); color: var(--chama-tinta); } .vt-formigueiro-ficha.precisa span { color: inherit; }
+.vt-formigueiro-fala { max-width: calc(260px * var(--etiquetas)); padding: 6px 11px; border: 1px solid var(--line-strong); border-radius: var(--r); background: var(--bg-raised); color: var(--text); overflow-wrap: anywhere; z-index: 1; }

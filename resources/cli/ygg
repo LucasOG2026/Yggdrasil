@@ -1,0 +1,6 @@
+#!/bin/sh
+# CLI do Yggdrasil para shells POSIX (Git Bash, que o Claude Code usa no Windows).
+# Usa o Node embutido no Yggdrasil.exe (YGG_NODE) ou um Node instalado.
+export ELECTRON_RUN_AS_NODE=1
+NODE="${YGG_NODE:-node}"
+exec "$NODE" "$(dirname "$0")/ygg.js" "$@"
